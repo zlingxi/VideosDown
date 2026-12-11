@@ -6,7 +6,7 @@
 
 **基于 Proprietary 协议的跨平台桌面视频下载工具，支持列表合集下载、批量下载、字幕封面独立下载与视频转码**
 
-[![Version](https://img.shields.io/badge/version-4.2.2-5bc372.svg)](https://www.aizzx.top/VideosDown)
+[![Version](https://img.shields.io/badge/version-4.2.3-5bc372.svg)](https://www.aizzx.top/VideosDown)
 [![License](https://img.shields.io/badge/license-Proprietary-orange.svg)](LICENSE.md)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20macOS%20Apple%20Silicon%20%7C%20macOS%20Intel-lightgrey.svg)](#-安装)
 [![Core](https://img.shields.io/badge/core-yt--dlp%20%2B%20FFmpeg-red.svg)](https://github.com/yt-dlp/yt-dlp)
@@ -82,9 +82,9 @@
 
 | 平台 | 要求 | 获取方式 |
 | --- | --- | --- |
-| Windows x64 | Windows 10 22H2+（推荐 Win11） | [官网下载](https://www.aizzx.top/VideosDown) |
-| macOS Apple Silicon | macOS 11 及以上 | [官网下载](https://www.aizzx.top/VideosDown) |
-| macOS Intel | macOS 10.13 及以上 | [官网下载](https://www.aizzx.top/VideosDown) |
+| Windows x64 | Windows 10 22H2+（推荐 Win11） | [官网下载](https://videosdown.aizzx.top/) |
+| macOS Apple Silicon | macOS 11 及以上 | [官网下载](https://videosdown.aizzx.top/) |
+| macOS Intel | macOS 10.13 及以上 | [官网下载](https://videosdown.aizzx.top/) |
 
 > 更多下载渠道（夸克网盘 / 百度网盘，含 Windows 绿色免安装版）见[官方文档](https://www.aizzx.top/20.html)。
 
